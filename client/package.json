@@ -21,7 +21,7 @@
     "bootstrap": "5.3.8",
     "graphql": "16.14.2",
     "graphql-request": "7.4.0",
-    "maplibre-gl": "6.9.0",
+    "maplibre-gl": "6.21.0",
     "react": "19.3.0",
     "react-bootstrap": "2.10.10",
     "react-dom": "19.3.0",
